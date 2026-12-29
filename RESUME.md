@@ -60,7 +60,7 @@ Graduated July 2022
 - Fortinet Network Security Associate (NSE 1, NSE 2 & NSE 3) — Fortinet Training Institute (Oct 2026)
 - Cisco Black Belt Routing Presales (Stages 1, 2 & 3) — Cisco (Jan 2026)
 - Certificate in Cybersecurity — TS Academy (Dec 2026)
-- Certificate in Artificial Intelligence & Machine Learning (In View) — Tech Crush (Dec 2026)
+- Certificate in Artificial Intelligence & Machine Learning — Tech Crush (Dec 2026)
 - Certificate in Skills Acquisition (Robotics & Coding) — Skills Acquisition Program (July 2019)
 
 ## ADDITIONAL INFORMATION
