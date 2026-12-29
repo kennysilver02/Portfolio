@@ -1,8 +1,8 @@
 # KENNETH CHINEMEREM
 
-IT Presales & Network Security Specialist | Cybersecurity Analyst
+Cybersecurity Analyst | IT Presales Engineer
 
-Lagos, Nigeria (Open to Remote & Hybrid) • +234 907 349 8963 • kennysilver02@gmail.com
+Lagos, Nigeria (Open to Remote) • +234 9073498963 • kennysilver02@gmail.com
 
 linkedin.com/in/kenneth-chinemerem • github.com/kennysilver02
 
@@ -10,21 +10,21 @@ linkedin.com/in/kenneth-chinemerem • github.com/kennysilver02
 
 ## PROFESSIONAL SUMMARY
 
-Results-driven Cybersecurity Analyst and IT Presales Engineer with a strong foundation in Computer Science, network security architecture, and technical solution scoping. Proven track record of bridging complex security and infrastructure requirements with tailored enterprise solutions—managing end-to-end RFP/bid evaluations, OEM/vendor sourcing, and technical compliance documentation. Certified in Fortinet Network Security (NSE 1–3) and Cisco Black Belt Routing Presales, combining hands-on proficiency in threat analysis, network troubleshooting, and AI-driven security concepts to protect organizational assets and accelerate secure technology adoption.
+Cybersecurity Analyst and Presales Engineer with a strong foundation in Computer Science, network security, technical solution scoping, IT support, and customer relations. Experienced in requirements clarification, RFP and bid evaluation, OEM/vendor sourcing, quotation pipeline tracking, proposal preparation, and technical compliance documentation. Certified in Fortinet Network Security (NSE 1–3) and Cisco Black Belt Routing Presales.
 
 ## CORE COMPETENCIES & TECHNICAL SKILLS
 
-- Cybersecurity & Network Defense: Network Security Principles, Threat & Vulnerability Assessment, Incident Response Workflows, Fortinet Security Fabric (NSE 1–3), Firewall Concepts, Data Privacy & Confidentiality
+- Cybersecurity & Network Defense: Cybersecurity Fundamentals, Network Security Principles, Fortinet Security Fabric (NSE 1–3), IT Troubleshooting, Data Privacy & Confidentiality
 - Networking & IT Infrastructure: Enterprise Routing & Switching (Cisco Black Belt Stage 1–3), TCP/IP, DNS, DHCP, VPNs, System Administration, Hardware & OS Troubleshooting
 - Technical Presales & Advisory: Technical Discovery & Scoping, RFP/RFQ/Tender Analysis, Solution Architecture Alignment, Bill of Materials (BoM) Verification, Go/No-Go Bid Feasibility, OEM & Distributor Sourcing
 - Tools, AI & Productivity: Applied AI & Machine Learning in Security, Microsoft Office 365 Suite (Advanced Excel, Word, PowerPoint), CRM & Pipeline Tracking, Technical Documentation
-- Professional & Soft Skills: Analytical Problem-Solving, Cross-Functional Stakeholder Communication, High Attention to Detail, Adaptability, Client Relationship Management
+- Professional & Soft Skills: Analytical Problem-Solving, Adaptability, Attention to Detail, IT Troubleshooting, Customer Relationship Management
 
 ## PROFESSIONAL EXPERIENCE
 
 ### Hafol Resources Limited
 Lagos, Nigeria  
-IT Presales Engineer  
+Presales Engineer
 Sep 2023 – Present
 
 - Requirements Discovery & Technical Scoping: Partner with sales executives and senior presales architects to evaluate incoming client inquiries, diagnose infrastructure and security gaps, and define clear technical specifications prior to solution design.
@@ -43,14 +43,14 @@ Aug 2022 – Sep 2022
 
 ## EDUCATION
 
-### Yaba College of Technology (YABATECH)
+### Yaba College of Education
 Lagos, Nigeria  
 Higher National Diploma (HND) in Computer Science  
-Graduated Sep 2026
+June 2026
 
 Relevant Coursework: Computer Security, Network Architecture, Computer System Troubleshooting, Operating Systems, Database Management.
 
-### Yaba College of Technology (YABATECH)
+### Yaba College of Education
 Lagos, Nigeria  
 National Diploma (ND) in Computer Science  
 Graduated July 2022
@@ -59,8 +59,8 @@ Graduated July 2022
 
 - Fortinet Network Security Associate (NSE 1, NSE 2 & NSE 3) — Fortinet Training Institute (Oct 2026)
 - Cisco Black Belt Routing Presales (Stages 1, 2 & 3) — Cisco (Jan 2026)
-- Certificate in Cybersecurity — TS Academy (Oct 2026)
-- Certificate in Artificial Intelligence & Machine Learning (In Progress) — Tech Crush (Expected Dec 2026)
+- Certificate in Cybersecurity — TS Academy (Dec 2026)
+- Certificate in Artificial Intelligence & Machine Learning (In View) — Tech Crush (Dec 2026)
 - Certificate in Skills Acquisition (Robotics & Coding) — Skills Acquisition Program (July 2019)
 
 ## ADDITIONAL INFORMATION
