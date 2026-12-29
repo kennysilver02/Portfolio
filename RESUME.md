@@ -1,6 +1,6 @@
 # KENNETH CHINEMEREM
 
-Cybersecurity Analyst | IT Presales Engineer
+Cybersecurity Analyst
 
 Lagos, Nigeria (Open to Remote) • +234 9073498963 • kennysilver02@gmail.com
 
@@ -10,36 +10,36 @@ linkedin.com/in/kenneth-chinemerem • github.com/kennysilver02
 
 ## PROFESSIONAL SUMMARY
 
-Cybersecurity Analyst and Presales Engineer with a strong foundation in Computer Science, network security, technical solution scoping, IT support, and customer relations. Experienced in requirements clarification, RFP and bid evaluation, OEM/vendor sourcing, quotation pipeline tracking, proposal preparation, and technical compliance documentation. Certified in Fortinet Network Security (NSE 1–3) and Cisco Black Belt Routing Presales.
+Cybersecurity Analyst with a Computer Science background and experience in technical scoping, vendor sourcing, quotation pipeline tracking, bid evaluation, and proposal preparation. Holds certifications in Fortinet Network Security, Cisco Black Belt Routing Presales, cybersecurity, and AI and machine learning.
 
 ## CORE COMPETENCIES & TECHNICAL SKILLS
 
-- Cybersecurity & Network Defense: Cybersecurity Fundamentals, Network Security Principles, Fortinet Security Fabric (NSE 1–3), IT Troubleshooting, Data Privacy & Confidentiality
-- Networking & IT Infrastructure: Enterprise Routing & Switching (Cisco Black Belt Stage 1–3), TCP/IP, DNS, DHCP, VPNs, System Administration, Hardware & OS Troubleshooting
-- Technical Presales & Advisory: Technical Discovery & Scoping, RFP/RFQ/Tender Analysis, Solution Architecture Alignment, Bill of Materials (BoM) Verification, Go/No-Go Bid Feasibility, OEM & Distributor Sourcing
-- Tools, AI & Productivity: Applied AI & Machine Learning in Security, Microsoft Office 365 Suite (Advanced Excel, Word, PowerPoint), CRM & Pipeline Tracking, Technical Documentation
-- Professional & Soft Skills: Analytical Problem-Solving, Adaptability, Attention to Detail, IT Troubleshooting, Customer Relationship Management
+- Microsoft Office Suite
+- IT support and troubleshooting
+- Customer relations
+- Adaptability and attention to detail
+- Problem-solving
 
 ## PROFESSIONAL EXPERIENCE
 
-### Hafol Resources Limited
+### Hafol Resources Limited Company
 Lagos, Nigeria  
 Presales Engineer
 Sep 2023 – Present
 
-- Requirements Discovery & Technical Scoping: Partner with sales executives and senior presales architects to evaluate incoming client inquiries, diagnose infrastructure and security gaps, and define clear technical specifications prior to solution design.
-- OEM Coordination & Vendor Sourcing: Identify, evaluate, and coordinate with third-party OEMs, distributors, and technology partners to source optimal hardware, networking, and software configurations for complex enterprise deployments.
-- RFP/Bid Evaluation & Go/No-Go Feasibility: Analyze competitive tenders, RFPs, and RFQs alongside senior leadership to assess technical feasibility, delivery risk, compliance alignment, and win probability.
-- Technical Proposal & Compliance Documentation: Author comprehensive technical bid submissions, validate pricing and Bill of Materials (BoM) sheets, and compile mandatory regulatory and security compliance documentation.
-- Pipeline Management & Deal Acceleration: Track active quotation pipelines across deal stages, delivering timely technical clarifications and architecture updates that shorten sales cycles and accelerate client sign-off.
+- Collaborate with the sales and marketing team and senior presales engineers to review client requests, identify technical gaps, and clarify infrastructure requirements before solution design.
+- Research and source third-party vendors, distributors, and OEMs to identify hardware, software, and delivery partners for client inquiries.
+- Monitor the customer pipeline for issued quotations, track deal stages, and support sales representatives with technical updates to accelerate client sign-off.
+- Work with senior colleagues to analyze tenders, RFPs, and bid opportunities, assessing project feasibility, win probability, and alignment with company delivery capabilities.
+- Assist with technical bid submissions, pricing sheet verification, and compliance documentation for tender applications.
 
 ### Muimar Harbs Company
 Lagos, Nigeria  
 Digital Marketing & Customer Relations Associate  
 Aug 2022 – Sep 2022
 
-- Targeted Campaign Execution: Designed and executed data-driven digital advertising campaigns via Meta/Facebook Ads, optimizing audience targeting to drive customer acquisition and product visibility.
-- Client Data Privacy & Transaction Security: Managed direct customer communications, inquiries, and digital transactions while strictly enforcing customer data privacy and confidentiality protocols.
+- Executed targeted Facebook Ads campaigns to promote herbal products and acquire customers.
+- Handled customer inquiries and transactions while maintaining data privacy and confidentiality.
 
 ## EDUCATION
 
@@ -48,7 +48,7 @@ Lagos, Nigeria
 Higher National Diploma (HND) in Computer Science  
 June 2026
 
-Relevant Coursework: Computer Security, Network Architecture, Computer System Troubleshooting, Operating Systems, Database Management.
+Relevant courses: Computer Science, Computer System Troubleshooting, Computer Security.
 
 ### Yaba College of Education
 Lagos, Nigeria  
@@ -57,13 +57,14 @@ Graduated July 2022
 
 ## CERTIFICATIONS & PROFESSIONAL TRAINING
 
-- Fortinet Network Security Associate (NSE 1, NSE 2 & NSE 3) — Fortinet Training Institute (Oct 2026)
-- Cisco Black Belt Routing Presales (Stages 1, 2 & 3) — Cisco (Jan 2026)
-- Certificate in Cybersecurity — TS Academy (Dec 2026)
-- Certificate in Artificial Intelligence & Machine Learning — Tech Crush (Dec 2026)
-- Certificate in Skills Acquisition (Robotics & Coding) — Skills Acquisition Program (July 2019)
+- Certificate in Skills Acquisition (Robotics and Coding) (July 2019)
+- Certificate of Black Belt Routing Presales, Stages 1, 2 and 3 (Jan 2026)
+- Certificate in Cybersecurity, Fortinet NSE 1, NSE 2 and NSE 3 (Oct 2026)
+- Certificate in Cyber Security, TS Academy (Dec 2026)
+- Certificate in AI and Machine Learning, Tech Crush (Dec 2026)
 
 ## ADDITIONAL INFORMATION
 
-Languages: English (Fluent), Igbo (Native)  
-Interests: Cybersecurity Labs & CTF Challenges, Musical Instruments, Football, Travel
+Languages: English (fluent), Igbo (native)
+
+Interests: Musical instruments, football, travelling
